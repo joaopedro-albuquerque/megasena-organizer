@@ -1,0 +1,57 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Cache e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Testes, cobertura e linters
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Empacotamento / build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Banco de dados local e arquivos gerados/exportados pelo usuário
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+data/*.xlsx
+data/*.xls
+data/*.csv
+*_jogos.txt
+*_jogos.csv
+carteira_*.txt
+carteira_*.csv
+
+# Segredos e variáveis de ambiente locais
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editores, IDEs e sistema operacional
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
